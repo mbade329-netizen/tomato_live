@@ -38,3 +38,42 @@ def create_order(
     db.refresh(new_order)
 
     return new_order
+
+
+@router.patch("/{order_id}/status")
+def update_order_status(
+    order_id: int,
+    status: str,
+    db: Session = Depends(get_db)
+):
+    order = db.query(Order).filter(Order.id == order_id).first()
+
+    if not order:
+        raise HTTPException(
+            status_code=404,
+            detail="Order not found"
+        )
+
+    allowed_statuses = [
+        "PLACED",
+        "ACCEPTED",
+        "DISPATCHED",
+        "DELIVERED",
+        "CANCELLED"
+    ]
+
+    if status.upper() not in allowed_statuses:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid order status"
+        )
+
+    order.status = status.upper()
+    db.commit()
+    db.refresh(order)
+
+    return {
+        "message": "Order status updated successfully",
+        "order_id": order.id,
+        "status": order.status
+    }
