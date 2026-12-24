@@ -47,3 +47,9 @@ http://127.0.0.1:8000/docs
 ## Project Status
 
 Core backend APIs and database integration implemented successfully. API testing completed, with all current tests passing.
+## Screenshots
+
+### Swagger UI - API Documentation
+![Swagger UI](screenshots/swagger_ui_3.png)
+
+![Swagger UI](screenshots/Swagger_ui_4.png)
