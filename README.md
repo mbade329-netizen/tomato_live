@@ -91,7 +91,7 @@ Feature Status
 | Swagger Documentation | Completed |
 | Automated Tests | 2 tests passed |
 
-AI Usage Log
+ ## AI Usage Log
 
 AI assistance (ChatGPT) was used for:
 
