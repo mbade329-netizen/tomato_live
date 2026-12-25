@@ -75,18 +75,21 @@ Never commit real passwords, database credentials, or secret keys.
 Use your own test account. Never publish real passwords or JWT tokens.
 Feature Status
 
-Feature| Status
-User Registration| Completed
-User Login| Completed
-Password Hashing| Completed
-JWT Authentication| Completed
-Order Creation| Implemented
-Order Status Updates| Implemented
-Rider Location Update API| Implemented
-Continuous GPS Tracking| Not Implemented
-PostgreSQL Integration| Completed
-Swagger Documentation| Completed
-Automated Tests| 2 tests passed
+## Feature Status
+
+| Feature | Status |
+|---|---|
+| User Registration | Completed |
+| User Login | Completed |
+| Password Hashing | Completed |
+| JWT Authentication | Completed |
+| Order Creation | Implemented |
+| Order Status Updates | Implemented |
+| Rider Location Update API | Implemented |
+| Continuous GPS Tracking | Not Implemented |
+| PostgreSQL Integration | Completed |
+| Swagger Documentation | Completed |
+| Automated Tests | 2 tests passed |
 
 AI Usage Log
 
