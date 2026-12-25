@@ -64,7 +64,6 @@ Required environment variables:
 - ACCESS_TOKEN_EXPIRE_MINUTES
 
 Never commit real passwords, database credentials, or secret keys.
-Never commit real passwords, database credentials, or secret keys.
 ## Test Login Instructions
 
 1. Open the Swagger UI: https://tomato-live-htxp.onrender.com/docs
