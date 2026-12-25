@@ -53,17 +53,17 @@ Core backend APIs and database integration implemented successfully. API testing
 ![Swagger UI](screenshots/swagger_ui_3.png)
 
 ![Swagger UI](screenshots/Swagger_ui_4.png)
-Environment Configuration
+## Environment Configuration
 
-Create a ".env" file using ".env.example" as a reference.
+Create a `.env` file using `.env.example` as a reference.
 
 Required environment variables:
-
 - DATABASE_URL
 - SECRET_KEY
 - ALGORITHM
 - ACCESS_TOKEN_EXPIRE_MINUTES
 
+Never commit real passwords, database credentials, or secret keys.
 Never commit real passwords, database credentials, or secret keys.
 
 Test Login Instructions
