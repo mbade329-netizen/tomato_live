@@ -65,16 +65,14 @@ Required environment variables:
 
 Never commit real passwords, database credentials, or secret keys.
 Never commit real passwords, database credentials, or secret keys.
+## Test Login Instructions
 
-Test Login Instructions
-
-1. Open the Swagger UI.
-2. Register a test user using "/auth/register".
-3. Login using "/auth/login".
+1. Open the Swagger UI: https://tomato-live-htxp.onrender.com/docs
+2. Register a test user using `/auth/register`.
+3. Login using `/auth/login`.
 4. Copy the returned access token for authorized API requests.
 
-Use your own test account. Do not publish real passwords or JWT tokens.
-
+Use your own test account. Never publish real passwords or JWT tokens.
 Feature Status
 
 Feature| Status
