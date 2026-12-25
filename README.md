@@ -53,3 +53,51 @@ Core backend APIs and database integration implemented successfully. API testing
 ![Swagger UI](screenshots/swagger_ui_3.png)
 
 ![Swagger UI](screenshots/Swagger_ui_4.png)
+Environment Configuration
+
+Create a ".env" file using ".env.example" as a reference.
+
+Required environment variables:
+
+- DATABASE_URL
+- SECRET_KEY
+- ALGORITHM
+- ACCESS_TOKEN_EXPIRE_MINUTES
+
+Never commit real passwords, database credentials, or secret keys.
+
+Test Login Instructions
+
+1. Open the Swagger UI.
+2. Register a test user using "/auth/register".
+3. Login using "/auth/login".
+4. Copy the returned access token for authorized API requests.
+
+Use your own test account. Do not publish real passwords or JWT tokens.
+
+Feature Status
+
+Feature| Status
+User Registration| Completed
+User Login| Completed
+Password Hashing| Completed
+JWT Authentication| Completed
+Order Creation| Implemented
+Order Status Updates| Implemented
+Rider Location Update API| Implemented
+Continuous GPS Tracking| Not Implemented
+PostgreSQL Integration| Completed
+Swagger Documentation| Completed
+Automated Tests| 2 tests passed
+
+AI Usage Log
+
+AI assistance (ChatGPT) was used for:
+
+- Understanding project architecture.
+- Debugging Python and FastAPI errors.
+- Guidance on API implementation.
+- Documentation preparation.
+- Deployment troubleshooting.
+
+All project implementation and testing were reviewed during development.
